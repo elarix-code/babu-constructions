@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Babu Construction | Residential & Commercial Construction</title>
+<meta name="description" content="Babu Construction: residential and commercial construction, architectural planning, structural works, renovation and finishing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#142b45;--gold:#d6a84f;--gold-soft:#ffefd7;--green:#15803d;--text:#5c5f60;--ink:#252525;--line:#e1e3e4;--bg:#f5f6f7;--white:#fff;--radius:12px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Lato',system-ui,sans-serif;color:var(--text);background:#fff;line-height:1.6}
+h1,h2,h3,.btn,.eyebrow,nav a{font-family:'Mulish',system-ui,sans-serif}
+img{max-width:100%;display:block}
+a{color:inherit}
+.container{max-width:1216px;margin:0 auto;padding:0 32px}
+section{padding:96px 0}
+.eyebrow{display:inline-block;background:var(--gold-soft);color:#412d00;font-size:13px;font-weight:700;letter-spacing:.65px;text-transform:uppercase;padding:4px 12px;border-radius:4px;margin-bottom:12px}
+.eyebrow.light{background:transparent;color:var(--gold)}
+h2{font-size:38px;line-height:46px;letter-spacing:-.5px;color:var(--navy);font-weight:800}
+.lead{font-size:16px;line-height:25px;margin-top:12px;max-width:672px}
+.dark{background:var(--navy);color:#ffffffcc}
+.dark h2{color:#fff}
+.bg-light{background:var(--bg)}
+.btn{display:inline-flex;align-items:center;gap:8px;justify-content:center;padding:14px 24px;border-radius:8px;font-weight:700;font-size:15px;letter-spacing:.25px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;background:none}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(20,43,69,.18)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-white{background:#fff;color:var(--navy)}
+.btn-outline{border-color:var(--navy);color:var(--navy);background:#fff;padding:9px 17px;font-size:13px;letter-spacing:.5px}
+.btn-wa{background:var(--green);color:#fff}
+.btn-block{width:100%}
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:'Mulish',sans-serif;font-weight:800;font-size:20px;text-decoration:none;color:#fff}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{color:#ffffffe6;text-decoration:none;font-weight:600;font-size:15px}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{display:flex;gap:12px;align-items:center}
+.menu-btn{display:none;background:none;border:1px solid #ffffff55;color:#fff;border-radius:6px;padding:6px 10px;font-size:20px;cursor:pointer}
+/* hero */
+.hero{position:relative;background:var(--navy);color:#fff;padding:112px 0;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#142b45f2 35%,#142b4599 100%),linear-gradient(135deg,#1f3d5c,#0b1826)}
+.hero .container{position:relative}
+.hero h1{font-size:56px;line-height:64px;letter-spacing:-1px;font-weight:800;max-width:768px}
+.hero p{font-size:18px;line-height:28px;color:#ffffffe6;margin:24px 0 32px;max-width:680px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:16px}
+.hero .tag{margin-bottom:24px}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:25px}
+.card h3{font-size:17px;color:var(--navy);margin-bottom:8px}
+.card p{font-size:14px;line-height:21px}
+.quality{background:var(--navy);border-radius:var(--radius);padding:24px;margin-top:16px;color:#fff}
+.quality h3{color:#fff;font-size:17px;margin-bottom:4px}
+.quality p{color:#ffffffd9;font-size:14px;line-height:21px}
+.visuals{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.photo{border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;box-shadow:0 1px 2px #0000000d;position:relative;background:linear-gradient(135deg,#dfe6ee,#b9c7d6);min-height:300px}
+.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.photo.offset{margin-top:32px}
+.photo .ph-label{position:absolute;left:12px;bottom:12px;background:#142b45cc;color:#fff;font-size:12px;padding:4px 8px;border-radius:4px}
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 1px 2px #0000000d;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.svc:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(20,43,69,.12)}
+.svc .photo{border:0;border-radius:0;min-height:0;aspect-ratio:4/3}
+.svc .body{padding:24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.svc h3{font-size:20px;color:var(--navy)}
+.svc p{font-size:16px;line-height:25px}
+.svc a{margin-top:auto;padding-top:12px;color:var(--navy);font-weight:700;text-decoration:none;font-family:'Mulish',sans-serif}
+.svc a:hover{color:var(--gold)}
+/* projects */
+.proj-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tab{background:var(--bg);color:var(--ink);border:0;border-radius:8px;padding:8px 16px;font-family:'Mulish',sans-serif;font-weight:600;font-size:13px;letter-spacing:.5px;cursor:pointer;transition:background .2s}
+.tab[aria-selected="true"]{background:var(--navy);color:#fff}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.proj{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 1px 2px #0000000d;transition:transform .25s}
+.proj:hover{transform:translateY(-4px)}
+.proj .photo{border:0;border-radius:0;min-height:0;aspect-ratio:4/3}
+.proj .meta{display:flex;justify-content:space-between;align-items:center;font-size:13px;margin-bottom:8px}
+.pill{background:var(--gold-soft);color:#412d00;font-family:'Mulish',sans-serif;font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:2px 8px;border-radius:4px}
+.proj .body{padding:24px}
+.proj h3{font-size:20px;color:var(--navy);margin-bottom:8px}
+.proj p{font-size:14px;line-height:21px;margin-bottom:16px}
+.proj[hidden]{display:none}
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.why .card{background:#ffffff1a;border-color:#ffffff26;color:#ffffffcc}
+.why h3{color:#fff;font-size:20px}
+.why p{color:#ffffffcc}
+.ico{width:28px;height:28px;color:var(--gold);font-size:24px;margin-bottom:8px;line-height:1}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:48px;position:relative}
+.steps::before{content:"";position:absolute;top:28px;left:10%;right:10%;height:2px;background:#c5c7c8}
+.step{position:relative;display:flex;flex-direction:column;gap:12px}
+.step .dot{width:56px;height:56px;border-radius:50%;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Mulish',sans-serif;font-weight:800;border:4px solid var(--bg);position:relative;z-index:1}
+.step:last-child .dot{background:var(--gold);color:var(--navy)}
+.step small{font-family:'Mulish',sans-serif;font-weight:700;font-size:12px;letter-spacing:.5px;color:var(--gold);text-transform:uppercase}
+.step h3{font-size:17px;color:var(--navy)}
+.step p{font-size:14px;line-height:21px}
+/* testimonials */
+.testi{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.tcard{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:25px;display:flex;flex-direction:column;gap:16px}
+.stars{color:var(--gold);letter-spacing:3px}
+.tcard blockquote{color:var(--ink);font-size:16px;line-height:25px;flex:1}
+.tfoot{border-top:1px solid var(--line);padding-top:12px}
+.tfoot strong{display:block;color:var(--navy);font-family:'Mulish',sans-serif}
+.tfoot span{font-size:14px}
+.sample-note{font-size:13px;color:#8a8d8e;margin-top:24px;font-style:italic}
+/* contact */
+.contact{display:grid;grid-template-columns:5fr 7fr;gap:32px;align-items:start}
+.info{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:25px;display:flex;flex-direction:column;gap:20px}
+.row{display:flex;gap:16px;align-items:flex-start}
+.ico-box{width:40px;height:40px;border-radius:8px;background:#eaf1ff;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--navy);font-size:18px}
+.row small{display:block;font-family:'Mulish',sans-serif;font-weight:700;font-size:12px;letter-spacing:.5px;text-transform:uppercase;color:var(--text)}
+.row strong{display:block;color:var(--navy);font-family:'Mulish',sans-serif;font-size:17px;word-break:break-word}
+.row a{color:var(--navy);text-decoration:none}
+.row a:hover{color:var(--gold)}
+.map{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.map iframe{width:100%;height:260px;border:0;display:block}
+.map-foot{padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:33px;box-shadow:0 1px 1px #0000000d}
+.form h3{font-size:26px;color:var(--navy);margin-bottom:8px;letter-spacing:-.25px}
+.form>p{font-size:14px;margin-bottom:20px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-family:'Mulish',sans-serif;font-weight:600;font-size:13px;letter-spacing:.5px;color:var(--navy)}
+.field input{border:1px solid #c5c7c8;border-radius:8px;padding:14px 16px;font:inherit;font-size:16px;color:var(--ink);background:#fff}
+.field input:focus{outline:3px solid #d6a84f66;border-color:var(--gold)}
+.field input[aria-invalid="true"]{border-color:#b91c1c}
+.err{color:#b91c1c;font-size:13px;min-height:18px}
+.form-msg{margin-top:14px;font-size:15px;min-height:22px}
+.form-msg.ok{color:var(--green)}
+.form-msg.bad{color:#b91c1c}
+.form .btn{margin-top:16px;width:100%}
+.hp{position:absolute;left:-9999px}
+/* faq */
+.faq{max-width:896px;margin:40px auto 0;display:flex;flex-direction:column;gap:16px}
+details{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:22px 24px;font-family:'Mulish',sans-serif;font-weight:700;font-size:17px;color:var(--navy);display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;color:var(--gold);transition:transform .2s}
+details[open] summary::after{content:"–"}
+details p{padding:0 24px 24px;background:#fff;border-top:1px solid var(--line);padding-top:12px}
+/* floating whatsapp */
+.wa-float{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:60;transition:transform .2s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+/* footer */
+footer{background:#0b1826;color:#ffffffb3;padding:56px 0 24px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font-family:'Mulish',sans-serif;margin-bottom:12px}
+footer a{color:#ffffffb3;text-decoration:none;display:block;margin-bottom:8px}
+footer a:hover{color:var(--gold)}
+.copy{border-top:1px solid #ffffff1a;margin-top:32px;padding-top:20px;text-align:center;font-size:13px}
+/* responsive */
+@media (max-width:1024px){
+  .grid3,.why{grid-template-columns:repeat(2,1fr)}
+  .projects{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);gap:40px}
+  .steps::before{display:none}
+  .testi{grid-template-columns:1fr}
+  .about,.contact{grid-template-columns:1fr}
+  h2{font-size:32px;line-height:40px}
+  .hero h1{font-size:44px;line-height:52px}
+}
+@media (max-width:760px){
+  .container{padding:0 20px}
+  section{padding:64px 0}
+  .menu-btn{display:block}
+  .nav-links{position:absolute;top:72px;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:8px 20px 16px;display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:12px 0;border-bottom:1px solid #ffffff1a}
+  .nav-cta .btn{display:none}
+  .hero{padding:72px 0}
+  .hero h1{font-size:34px;line-height:42px}
+  .hero p{font-size:16px}
+  .grid3,.why,.projects{grid-template-columns:1fr}
+  .fields{grid-template-columns:1fr}
+  .form{padding:22px}
+  .fgrid{grid-template-columns:1fr}
+  .photo{min-height:220px}
+  .photo.offset{margin-top:0}
+  .visuals{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .wa-float{width:54px;height:54px;right:14px;bottom:14px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ CONFIGURATION (edit these) ============ -->
+<script>
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxqSUZ1CHl5Rz5uwNjMRc88S3mMbQyTm5K7DcWDoEzzfmmpW1spJ8fTAnosKIjR9HjP/exec";
+const PAYMENT_URL = "https://payments.cashfree.com/forms/getaudit";
+const WHATSAPP_NUMBER = "917695873910";          // international format, no "+" (Figma: +91 7695873910)
+const WHATSAPP_LINK = "https://wa.me/message/BFMB3VTA4CGZG1";
+const WHATSAPP_MESSAGE = "Hello Babu Construction, I am interested in your construction services. I would like to discuss my project.";
+const GOOGLE_MAPS_URL = "PASTE_YOUR_GOOGLE_MAPS_LOCATION_URL_HERE";
+const DIRECTIONS_URL = "https://www.google.com/maps/search/?api=1&query=Ajay+Home%2C+1st%2C+Thiruvalluvar+St%2C+Balaji+Nagar%2C+Pachaiappan+Nagar+Phase+II%2C+Koladdi+Village%2C+Ayappakkam%2C+Thiruverkadu%2C+Tamil+Nadu+600095";
+const MAP_EMBED_URL = "https://www.google.com/maps?q=Vridhachalam+Cuddalore+606003&output=embed";
+const PHONE_DISPLAY = "+91-7695873910";
+const PHONE_TEL = "+917695873910";
+const EMAIL = "tselvanr846@gmail.com";
+const ADDRESS = "208, North Street, Vridhachalam, Cuddalore 606003";
+/* Sample photos: paste image URLs here (Unsplash/Pexels or your own). Empty = labelled placeholder. */
+const SAMPLE_IMAGES = {
+  hero: "",
+  about1: "https://images.unsplash.com/photo-1503387762-592dee58c8b5?auto=format&fit=crop&w=1200&q=85",
+  about2: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85",
+  svc1: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
+  svc2: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85",
+  svc3: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+  svc4: "https://images.unsplash.com/photo-1503387762-592dee58c8b5?auto=format&fit=crop&w=1200&q=85",
+  svc5: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1200&q=85",
+  svc6: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85",
+  proj1: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
+  proj2: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85",
+  proj3: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85"
+};
+</script>
+
+<header>
+  <nav class="container nav" aria-label="Main navigation">
+    <a href="#top" class="logo">BABU<span> CONSTRUCTION</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-gold" href="#contact" style="padding:9px 17px;font-size:13px">Free Consultation</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">&#9776;</button>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- 1. HERO -->
+<section class="hero" aria-labelledby="hero-title" style="padding:112px 0">
+  <div class="container">
+    <span class="eyebrow tag" style="background:#142b45cc;color:var(--gold);border:1px solid #d6a84f66">Residential &amp; Commercial Construction</span>
+    <h1 id="hero-title">Building Your Dreams,<br>Creating Your Future.</h1>
+    <p>From concept to completion, Babu Construction delivers quality construction solutions with trust, precision, and commitment.</p>
+    <div class="actions">
+      <a class="btn btn-gold" href="#contact">Start Your Project &rarr;</a>
+      <a class="btn btn-white" href="#contact">Get Free Consultation</a>
+      <a class="btn btn-wa" href="#" data-wa>WhatsApp Us</a>
+      <a class="btn btn-gold" href="#" id="auditBtn" data-payment>Free Audit for &#8377;1</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. ABOUT -->
+<section id="about" class="about-wrap" aria-labelledby="about-title" style="background:#fff">
+  <div class="container about">
+    <div class="visuals">
+      <div class="photo" role="img" aria-label="Babu Construction engineers reviewing blueprints on site"><img data-img="about1" alt="Engineers reviewing blueprints on site" hidden><span class="ph-label">Sample photo</span></div>
+      <div class="photo offset" role="img" aria-label="Modern architectural stonework and timber facade detail"><img data-img="about2" alt="Modern stonework and timber facade" hidden><span class="ph-label">Sample photo</span></div>
+    </div>
+    <div>
+      <span class="eyebrow">About Babu Construction</span>
+      <h2 id="about-title">Building Trust Through Quality Construction.</h2>
+      <p class="lead">Babu Construction is a dedicated residential and commercial construction company committed to delivering reliable, well-engineered building solutions. We partner closely with homeowners and businesses to turn architectural plans into enduring structures.</p>
+      <div class="pillars">
+        <div class="card"><h3>&#9873; Our Mission</h3><p>To deliver structurally sound, aesthetically refined homes and commercial spaces on schedule, with transparent pricing and attentive site supervision.</p></div>
+        <div class="card"><h3>&#9733; Our Vision</h3><p>To be the most trusted construction partner in the region, recognized for engineering integrity, architectural craftsmanship, and lasting client relationships.</p></div>
+      </div>
+      <div class="quality"><h3>Quality &amp; Safety Commitment</h3><p>Every project follows strict structural engineering codes, certified material testing, and daily on-site safety protocols to protect our workforce and your investment.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SERVICES -->
+<section id="services" class="bg-light" aria-labelledby="services-title">
+  <div class="container">
+    <span class="eyebrow">What We Build</span>
+    <h2 id="services-title">Our Construction Services</h2>
+    <p class="lead">Comprehensive engineering, architectural, and contracting services tailored for residential and commercial developments.</p>
+    <div class="grid3">
+      <article class="svc"><div class="photo" role="img" aria-label="Modern residential villa construction"><img data-img="svc1" alt="Modern residential villa construction" hidden><span class="ph-label">Sample photo</span></div><div class="body"><h3>Residential Building Construction</h3><p>Turnkey custom homes, independent villas, and multi-family residences built for comfort, light, and generational durability.</p><a href="#contact">Learn More &rarr;</a></div></article>
+      <article class="svc"><div class="photo" role="img" aria-label="Modern commercial office building construction"><img data-img="svc2" alt="Modern commercial office building" hidden><span class="ph-label">Sample photo</span></div><div class="body"><h3>Commercial Building Construction</h3><p>High-performance office complexes, retail showrooms, and commercial hubs engineered for operational efficiency and curb appeal.</p><a href="#contact">Learn More &rarr;</a></div></article>
+      <article class="svc"><div class="photo" role="img" aria-label="Modern open-plan house renovation"><img data-img="svc3" alt="Modern open-plan house renovation" hidden><span class="ph-label">Sample photo</span></div><div class="body"><h3>House Renovation</h3><p>Thoughtful structural remodeling, layout modernization, and space extensions that breathe new life into existing properties.</p><a href="#contact">Learn More &rarr;</a></div></article>
+      <article class="svc"><div class="photo" role="img" aria-label="Architectural blueprints and 3D scale model"><img data-img="svc4" alt="Architectural blueprints and scale model" hidden><span class="ph-label">Sample photo</span></div><div class="body"><h3>Architectural Planning</h3><p>Site-responsive floor plans, 3D elevation concepts, and permit-ready architectural drawings aligned with your vision.</p><a href="#contact">Learn More &rarr;</a></div></article>
+      <article class="svc"><div class="photo" role="img" aria-label="Reinforced concrete and steel structural construction"><img data-img="svc5" alt="Reinforced concrete and steel structure" hidden><span class="ph-label">Sample photo</span></div><div class="body"><h3>Structural Construction</h3><p>Precision foundation work, RCC framing, and load-bearing steel engineering executed to rigorous safety and quality benchmarks.</p><a href="#contact">Learn More &rarr;</a></div></article>
+      <article class="svc"><div class="photo" role="img" aria-label="Luxury indoor-outdoor architectural finishing"><img data-img="svc6" alt="Luxury indoor-outdoor finishing" hidden><span class="ph-label">Sample photo</span></div><div class="body"><h3>Interior and Exterior Works</h3><p>Facade cladding, custom joinery, flooring, waterproofing, and architectural lighting that complete every building with polish.</p><a href="#contact">Learn More &rarr;</a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. PROJECTS -->
+<section id="projects" aria-labelledby="projects-title">
+  <div class="container">
+    <div class="proj-head">
+      <div>
+        <span class="eyebrow">Portfolio Showcase</span>
+        <h2 id="projects-title">Turning Visions Into Reality.</h2>
+        <p class="lead" style="font-size:14px">Sample portfolio placeholders demonstrating our architectural capabilities across residential, commercial, and renovation scopes.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Project categories">
+        <button class="tab" role="tab" aria-selected="true" data-filter="all">All Projects</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="residential">Residential Projects</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="commercial">Commercial Projects</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="renovation">Renovation Projects</button>
+      </div>
+    </div>
+    <div class="projects">
+      <article class="proj" data-cat="residential">
+        <div class="photo" role="img" aria-label="Sample: Courtyard Residence"><img data-img="proj1" alt="Sample courtyard residence" hidden><span class="ph-label">Sample Placeholder</span></div>
+        <div class="body"><div class="meta"><span class="pill">Residential</span><span>[Location Placeholder]</span></div><h3>Courtyard Villa Concept</h3><p>Illustrative sample two-story modern family residence featuring cantilevered shading, natural stone cladding, and open courtyard living.</p><a class="btn btn-outline" href="#contact">View Project</a></div>
+      </article>
+      <article class="proj" data-cat="commercial">
+        <div class="photo" role="img" aria-label="Sample: Commercial Business Plaza"><img data-img="proj2" alt="Sample commercial business plaza" hidden><span class="ph-label">Sample Placeholder</span></div>
+        <div class="body"><div class="meta"><span class="pill">Commercial</span><span>[Location Placeholder]</span></div><h3>Apex Commercial Plaza Concept</h3><p>Illustrative sample three-story retail and office building with structural glass facade, accessible plaza entry, and flexible floor plates.</p><a class="btn btn-outline" href="#contact">View Project</a></div>
+      </article>
+      <article class="proj" data-cat="renovation">
+        <div class="photo" role="img" aria-label="Sample: Modern Home Extension and Renovation"><img data-img="proj3" alt="Sample home extension and renovation" hidden><span class="ph-label">Sample Placeholder</span></div>
+        <div class="body"><div class="meta"><span class="pill">Renovation</span><span>[Location Placeholder]</span></div><h3>Garden Extension Renovation</h3><p>Illustrative sample residential renovation integrating a steel-and-glass rear living pavilion with upgraded structural insulation and finishes.</p><a class="btn btn-outline" href="#contact">View Project</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. WHY CHOOSE US -->
+<section class="dark" aria-labelledby="why-title">
+  <div class="container">
+    <span class="eyebrow light">Our Commitment</span>
+    <h2 id="why-title">Why Choose Babu Construction?</h2>
+    <p class="lead">Six foundational standards that guide every blueprint, site inspection, and client handover.</p>
+    <div class="why">
+      <div class="card"><div class="ico">&#9881;</div><h3>Quality Construction</h3><p>Grade-certified concrete, steel, and finishing materials paired with strict multi-stage structural quality checks.</p></div>
+      <div class="card"><div class="ico">&#9993;</div><h3>Transparent Communication</h3><p>Clear itemized estimates, regular site progress updates, and direct access to your dedicated project lead.</p></div>
+      <div class="card"><div class="ico">&#10004;</div><h3>Professional Execution</h3><p>Experienced civil engineers, skilled tradespeople, and disciplined milestone scheduling from excavation to handover.</p></div>
+      <div class="card"><div class="ico">&#9873;</div><h3>Customer-Focused Approach</h3><p>Tailored architectural and budget solutions built around how your family lives or how your business operates.</p></div>
+      <div class="card"><div class="ico">&#9888;</div><h3>Safety Standards</h3><p>Compliant site safety gear, structural load verification, and clean, organized job sites at every phase.</p></div>
+      <div class="card"><div class="ico">&#10022;</div><h3>Attention to Detail</h3><p>Precision alignment in masonry, waterproofing, joinery, and exterior facades so every corner reflects lasting craft.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. PROCESS -->
+<section id="process" class="bg-light" aria-labelledby="process-title">
+  <div class="container">
+    <span class="eyebrow">How We Work</span>
+    <h2 id="process-title">Your Dream Project, Step by Step.</h2>
+    <p class="lead">A clear five-stage process designed to keep your build predictable, transparent, and stress-free.</p>
+    <ol class="steps" style="list-style:none">
+      <li class="step"><div class="dot">1</div><small>Step 1</small><h3>Initial Consultation</h3><p>Discuss your goals, timeline, and budget with our team via form, call, or WhatsApp.</p></li>
+      <li class="step"><div class="dot">2</div><small>Step 2</small><h3>Site Visit and Requirements</h3><p>Our engineers inspect plot dimensions, soil conditions, access, and structural requirements.</p></li>
+      <li class="step"><div class="dot">3</div><small>Step 3</small><h3>Planning and Estimation</h3><p>Receive architectural layouts, material specifications, and a transparent, itemized quotation.</p></li>
+      <li class="step"><div class="dot">4</div><small>Step 4</small><h3>Construction and Execution</h3><p>Disciplined site execution with regular milestone updates and quality-controlled workmanship.</p></li>
+      <li class="step"><div class="dot">5</div><small>Step 5</small><h3>Final Inspection and Handover</h3><p>Thorough walkthrough, quality sign-off, and key handover ready for you to move in.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 7. TESTIMONIALS -->
+<section aria-labelledby="testi-title">
+  <div class="container">
+    <span class="eyebrow">Client Feedback</span>
+    <h2 id="testi-title">What Our Clients Say.</h2>
+    <p class="lead" style="font-size:14px">Sample testimonial placeholders illustrating client feedback formats. Verified client reviews will be published here.</p>
+    <div class="testi">
+      <article class="tcard"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;Placeholder feedback: The team kept us informed at every structural stage and delivered our family home with clean finishes and zero surprises.&rdquo;</blockquote><div class="tfoot"><strong>[tamil]</strong><span>Residential Homeowner</span></div></article>
+      <article class="tcard"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;Placeholder feedback: Professional site management and clear milestone scheduling allowed us to open our commercial space right on time.&rdquo;</blockquote><div class="tfoot"><strong>[tharun]</strong><span>Commercial Property Owner</span></div></article>
+      <article class="tcard"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>&ldquo;Placeholder feedback: From architectural planning to final interior finishes, Babu Construction handled our house renovation with care.&rdquo;</blockquote><div class="tfoot"><strong>[vinayak]</strong><span>Renovation Client</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 8. CONTACT -->
+<section id="contact" class="bg-light" aria-labelledby="contact-title">
+  <div class="container contact">
+    <div>
+      <span class="eyebrow">Get In Touch</span>
+      <h2 id="contact-title">Let's Build Your Dream Together.</h2>
+      <p class="lead">Have a construction project in mind? Get in touch with our team to discuss your requirements.</p>
+      <div class="info" style="margin-top:24px">
+        <div class="row"><div class="ico-box">&#9742;</div><div><small>Phone</small><strong><a href="tel:PHONE_TEL_PLACEHOLDER" data-phone>PHONE_DISPLAY_PLACEHOLDER</a></strong></div></div>
+        <div class="row"><div class="ico-box">&#9993;</div><div><small>Email</small><strong><a href="mailto:EMAIL_PLACEHOLDER" data-email>EMAIL_PLACEHOLDER</a></strong></div></div>
+        <div class="row"><div class="ico-box">&#9906;</div><div><small>Office Address</small><strong data-address>ADDRESS_PLACEHOLDER</strong></div></div>
+        <a class="btn btn-wa btn-block" href="#" data-wa>Chat Directly on WhatsApp</a>
+      </div>
+      <div class="map" style="margin-top:20px">
+        <iframe id="mapFrame" title="Babu Construction office location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map-foot"><span style="font-size:14px">Find our office on Google Maps.</span><a class="btn btn-navy" id="directionsBtn" href="#" target="_blank" rel="noopener">Get Directions</a></div>
+      </div>
+    </div>
+    <div class="form">
+      <h3>Request a Free Consultation</h3>
+      <p>Share your name, email, and phone number and our engineering team will respond within one business day.</p>
+      <form id="enquiryForm" novalidate>
+        <div class="fields">
+          <div class="field"><label for="name">Full Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Enter your full name" required><span class="err" id="nameErr"></span></div>
+          <div class="field"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 00000 00000" required><span class="err" id="phoneErr"></span></div>
+          <div class="field full"><label for="email">Email Address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><span class="err" id="emailErr"></span></div>
+        </div>
+        <button class="btn btn-navy" type="submit" id="submitBtn">Request a Free Consultation &rarr;</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- 9. FAQ -->
+<section id="faq" aria-labelledby="faq-title">
+  <div class="container" style="text-align:center">
+    <span class="eyebrow">Common Questions</span>
+    <h2 id="faq-title">Frequently Asked Questions</h2>
+    <div class="faq" style="text-align:left">
+      <details open><summary>What types of construction projects do you handle?</summary><p>We handle custom residential homes, multi-story commercial buildings, structural concrete and steel works, architectural planning, interior and exterior finishing, and full house renovations.</p></details>
+      <details><summary>How can I get a construction quotation?</summary><p>Share your project details through the enquiry form or WhatsApp. Our team will arrange a site visit and send a transparent, itemized quotation.</p></details>
+      <details><summary>Do you provide house renovation services?</summary><p>Yes. We handle structural remodeling, layout modernization, space extensions, and interior and exterior finishing.</p></details>
+      <details><summary>Can I discuss my building design requirements?</summary><p>Yes. Our architectural planning team will work with you on floor plans, 3D elevation concepts, and permit-ready drawings.</p></details>
+      <details><summary>How can I start my construction project?</summary><p>Use the enquiry form, call us, or chat on WhatsApp to begin with an initial consultation.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="fgrid">
+      <div><h4 style="font-size:20px">BABU <span style="color:var(--gold)">CONSTRUCTION</span></h4><p>Residential and commercial construction, architectural planning, and renovation.</p></div>
+      <div><h4>Quick Links</h4><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+      <div><h4>Contact</h4><a href="#" data-phone-link>PHONE_DISPLAY_PLACEHOLDER</a><a href="#" data-email-link>EMAIL_PLACEHOLDER</a><span style="display:block" data-address>ADDRESS_PLACEHOLDER</span></div>
+    </div>
+    <div class="copy">&copy; <span id="year"></span> Babu Construction. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="wa-float" href="#" data-wa aria-label="Chat with Babu Construction on WhatsApp" title="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.5L3 29l6.9-1.8c1.9 1 4.1 1.6 6.1 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4 1.1 1.1-3.9-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6 0-5.8 4.8-10.5 10.6-10.5s10.6 4.7 10.6 10.5S21.8 26.4 16 26.4zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 3.4 1.4 3.4.9 4 .9.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Helpers ---------- */
+  const $ = (s, r=document) => r.querySelector(s);
+  const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
+
+  /* ---------- Year, contact details, images ---------- */
+  $("#year").textContent = new Date().getFullYear();
+  $$("[data-phone]").forEach(a => { a.href = "tel:" + PHONE_TEL; a.textContent = PHONE_DISPLAY; });
+  $$("[data-phone-link]").forEach(a => { a.href = "tel:" + PHONE_TEL; a.textContent = PHONE_DISPLAY; });
+  $$("[data-email]").forEach(a => { a.href = "mailto:" + EMAIL; a.textContent = EMAIL; });
+  $$("[data-email-link]").forEach(a => { a.href = "mailto:" + EMAIL; a.textContent = EMAIL; });
+  $$("[data-address]").forEach(el => el.textContent = ADDRESS);
+  $$("[data-img]").forEach(img => {
+    const src = SAMPLE_IMAGES[img.dataset.img];
+    if (src) { img.src = src; img.hidden = false; img.parentElement.querySelector(".ph-label").hidden = true; }
+  });
+
+  /* ---------- Mobile menu ---------- */
+  const menuBtn = $("#menuBtn"), navLinks = $("#navLinks");
+  menuBtn.addEventListener("click", () => {
+    const open = navLinks.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", String(open));
+  });
+  $$("#navLinks a").forEach(a => a.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+  }));
+
+  /* ---------- Payment button (Cashfree) ---------- */
+  $("#auditBtn").addEventListener("click", e => {
+    e.preventDefault();
+    window.open(PAYMENT_URL, "_blank", "noopener");
+  });
+
+  /* ---------- WhatsApp ---------- */
+  function waUrl() {
+    if (WHATSAPP_NUMBER && !WHATSAPP_NUMBER.startsWith("PASTE")) {
+      return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(WHATSAPP_MESSAGE);
+    }
+    return WHATSAPP_LINK;
+  }
+  $$("[data-wa]").forEach(a => {
+    a.href = waUrl();
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+
+  /* ---------- Google Maps directions ---------- */
+  const directionsBtn = $("#directionsBtn");
+  directionsBtn.href = (GOOGLE_MAPS_URL && !GOOGLE_MAPS_URL.startsWith("PASTE")) ? GOOGLE_MAPS_URL : DIRECTIONS_URL;
+  $("#mapFrame").src = MAP_EMBED_URL;
+
+  /* ---------- Project filter tabs ---------- */
+  const tabs = $$(".tab");
+  tabs.forEach(tab => tab.addEventListener("click", () => {
+    const f = tab.dataset.filter;
+    tabs.forEach(t => t.setAttribute("aria-selected", String(t === tab)));
+    $$(".proj").forEach(p => { p.hidden = !(f === "all" || p.dataset.cat === f); });
+  }));
+
+  /* ---------- Form validation ---------- */
+  const form = $("#enquiryForm"), msg = $("#formMsg"), submitBtn = $("#submitBtn");
+  const rules = {
+    name:  { el: $("#name"),  err: $("#nameErr"),  test: v => v.trim().length >= 2, text: "Please enter your full name." },
+    phone: { el: $("#phone"), err: $("#phoneErr"), test: v => v.replace(/\D/g,"").length >= 10, text: "Please enter a valid phone number." },
+    email: { el: $("#email"), err: $("#emailErr"), test: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()), text: "Please enter a valid email address." }
+  };
+  function validate() {
+    let ok = true;
+    Object.values(rules).forEach(r => {
+      const valid = r.test(r.el.value);
+      r.el.setAttribute("aria-invalid", String(!valid));
+      r.err.textContent = valid ? "" : r.text;
+      if (!valid) ok = false;
+    });
+    return ok;
+  }
+
+  /* ---------- Form submit (Google Sheets via Apps Script, file:// safe) ---------- */
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    msg.className = "form-msg";
+    if (!validate()) { msg.textContent = ""; return; }
+
+    const data = {
+      name: rules.name.el.value.trim(),
+      email: rules.email.el.value.trim(),
+      phone: rules.phone.el.value.trim()
+    };
+    const url = SCRIPT_URL + "?" + new URLSearchParams(data);
+
+    submitBtn.disabled = true;
+    msg.textContent = "Sending your request...";
+
+    fetch(url, { method: "GET", mode: "no-cors" })
+      .then(() => showSuccess())
+      .catch(() => showError())
+      .finally(() => { submitBtn.disabled = false; });
+  });
+
+  function showSuccess() {
+    msg.className = "form-msg ok";
+    msg.textContent = "Thank you! Your request has been sent. Our team will contact you within one business day.";
+    form.reset();
+  }
+  function showError() {
+    msg.className = "form-msg bad";
+    msg.textContent = "Sorry, we could not send your request. Please try again or contact us on WhatsApp.";
+  }
+
+  /* ---------- Clear error on typing ---------- */
+  Object.values(rules).forEach(r => r.el.addEventListener("input", () => {
+    r.err.textContent = ""; r.el.removeAttribute("aria-invalid");
+  }));
+})();
+</script>
+</body>
+</html>
